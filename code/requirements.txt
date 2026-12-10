@@ -1,0 +1,5 @@
+# Todo 1 runs with the Python standard library only.
+# Later agents (logs, identity joins, local Ollama) will use:
+pandas>=2.2
+langgraph>=0.2
+# ollama or another local OpenAI-compatible client is added with the Intent agent.
